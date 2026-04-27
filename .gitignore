@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*/.idea/
+*.iml
+
+# Node.js
+node_modules/
+*/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Gradle / Android
+.gradle/
+*/.gradle/
+build/
+*/build/
+.kotlin/
+
+# Local machine config
+local.properties
+*/local.properties
+
+# Temporary files
+*.log
+*.tmp
